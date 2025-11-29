@@ -1,0 +1,11 @@
+link: a link(hyper link)one page to another page connect
+Types of link:
+1.external(link to another page)
+2.internal(within a page)
+3.Anchor link(jublink or bookmark) That is used particular pages
+
+common attitudes
+<href>=Hyper reference
+<target>=self,pair,top,blank:
+Self=open in same tag,blank=open in creat new tag
+internal link:

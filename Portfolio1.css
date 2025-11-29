@@ -1,0 +1,562 @@
+#main{
+    background-color: hotpink;
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+.side{
+    background-color: aliceblue;
+    width: 250px;
+    height:374%;
+    position:static;
+    
+}
+
+
+#center{
+    background-color: rgb(203, 195, 195);
+    width: 100%;
+    height:max-content;
+}
+.center1{
+    background-color: bisque;
+    width: 100%;
+    height: 200px;
+    border-radius:10px ;
+    margin-top: -20px;
+}
+.side1{
+    margin-left: 20px;
+    margin-top: 100px;
+    gap: 10px;
+    display:grid;
+    transition-duration: .5s;
+  
+}
+
+.w{
+    background-color: rgb(82, 224, 82);
+    width: 100px;
+    height: 25px;
+     border-radius: 10px;
+     color:black;
+    
+}
+.w:hover {
+    background-color: blue;
+    cursor: pointer;
+}
+.c{
+    background-color: rgb(65, 196, 65);
+    width: 70px;
+    height: 25px;
+     border-radius: 10px;
+     color: black;
+     text-align: center;
+}
+.email{
+    background-color: red;
+    width: 65px;
+    height: 25px;
+    border-radius: 10px;
+    text-align: center;
+    color: black;
+}
+#side2{
+    gap: 20px;
+    display: flex ;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+
+
+.git{
+    background-color: rgb(251, 255, 0);
+    width: 65px;
+    height: 25px;
+     border-radius: 10px;
+     color: black;
+}
+.link{
+    background-color: lavender;
+    width: 180px;
+    height: 30px;
+    text-align: center;
+    border-radius: 10px;
+ 
+}
+.link:hover {
+    background-color: greenyellow;
+    cursor: pointer;
+}
+
+#center2{
+    background-color: whitesmoke;
+    width: 500PX;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px;
+    color: orangered;
+   
+    font-size: 17px;
+    margin: 10px 0 5px 0;  
+    display: flex;
+    gap: 100PX;
+    margin-left: 250px;
+    
+}
+.bar {
+    background: #e6e6e6;
+    height: 12px;
+    border-radius: 6px;
+    position: relative;
+
+}
+.bar span {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, #ffc400, #ff6f00);
+    border-radius: 6px;
+    text-align: right;
+    padding-right: 5px;
+    color: white;
+    font-size: 10px;
+    line-height: 13px;}
+
+
+    .skill-box p {
+    font-size: 17px;
+    margin: 10px 0 5px 0;  
+}
+/* skill */
+#center21{
+    display: flex;
+   position: relative;
+    margin-top: 100px;
+}
+.center3{
+    background-color: white;
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    margin-left: 50px;
+    text-align: center;
+   
+}
+.center3:hover {
+  
+
+   box-shadow: 5px 6px 8px;
+    color:orangered;
+}
+
+.center4{
+    background-color: white;
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    margin-left: 50px;
+    text-align: center;
+}
+
+.center4:hover {
+ 
+   box-shadow: 5px 6px 8px;
+    color:rgb(69, 76, 216);
+}
+
+.center5{
+    background-color: white;
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    margin-left: 50px;
+    text-align: center;
+}
+
+.center5:hover {
+  
+  
+   box-shadow: 5px 6px 8px;
+    color:rgb(188, 15, 204);
+}
+
+#center22{
+    display: flex;
+   position: relative;
+    margin-top: 100px;}
+
+    .center6{
+    background-color: white;
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    margin-left: 50px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.center6:hover {
+  
+
+   box-shadow: 5px 6px 8px;
+    color:rgb(255, 38, 0);
+}
+
+ .center61{
+    background-color: white;
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    margin-left: 50px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.center61:hover {
+  
+
+   box-shadow: 5px 6px 8px;
+    color:rgb(68, 43, 227);
+}
+
+    .center8{
+    background-color: white;
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    margin-left: 50px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.center8:hover {
+
+   box-shadow: 5px 6px 8px;
+    color:rgb(227, 28, 94);
+}
+
+
+    .center9{
+    background-color: white;
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    margin-left: 50px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.center9:hover {
+
+   box-shadow: 5px 6px 8px;
+    color:springgreen;
+}
+
+/* intern */
+
+
+.card-container {
+    width: 450px;
+    margin: auto;
+    position: relative;
+}
+
+.badge-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: -15px;
+    padding: 0 5px;
+}
+
+.badge {
+    background-color: #e63946;
+    color: white;
+    padding: 6px 14px;
+    font-size: 12px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.intern-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 4px solid #f4c20d;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.header-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.header-row h2 {
+    margin-left: 10px;
+    font-size: 22px;
+    margin-bottom: 0;
+}
+
+.icon {
+    font-size: 25px;
+    color: #f4c20d;
+}
+
+.company {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.company i {
+    color: #707070;
+    margin-right: 5px;
+}
+
+.description {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.6;
+}
+#bot{
+    display: flex;
+}
+
+/* Education */
+/* Roever */
+
+
+
+.edu-card-container {
+    width: 500px;
+    margin: auto;
+    position: relative;
+    margin-left: 100px;
+}
+
+/* COMPLETED Badge */
+.status-badge {
+    background: #6a4ff8;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 22px;
+    border-radius: 20px;
+    position: absolute;
+    top: -10px;
+    right: 10px;
+}
+
+/* Card Container */
+.edu-card {
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    margin-top: 15px;
+    border-top: 4px solid #f4b400;
+    box-shadow: 0px 5px 25px rgba(0,0,0,0.08);
+    position: relative;
+}
+
+/* Orange Circle Ring */
+.corner-ring {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 4px solid #ff9a1f;
+    position: absolute;
+    top: -14px;
+    right: 25px;
+    background: white;
+}
+
+/* Header Row (Icon + Title) */
+.header-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.header-row h2 {
+    margin-left: 12px;
+    font-size: 24px;
+    margin-bottom: 0;
+    font-weight: 700;
+    color: #222;
+}
+
+.icon {
+    font-size: 24px;
+    color: #f4b400;
+}
+
+/* University / Date / Location Row */
+.details {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.details i {
+    margin-right: 5px;
+    color: #666;
+}
+
+/* Description */
+.description {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.7;
+}
+
+#Edu{
+    display: flex;
+    margin-top: 50px;
+}
+
+
+
+/* Karpagam */
+
+.edu-card-container {
+    width: 500px;
+    margin: auto;
+    position: relative;
+    margin-left: 100px;
+}
+
+/* COMPLETED Badge */
+.status-badge {
+    background: #6a4ff8;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 22px;
+    border-radius: 20px;
+    position: absolute;
+    top: -10px;
+    right: 10px;
+}
+
+/* Card Container */
+.edu-card {
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    margin-top: 15px;
+    border-top: 4px solid #f4b400;
+    box-shadow: 0px 5px 25px rgba(0,0,0,0.08);
+    position: relative;
+}
+
+/* Orange Circle Ring */
+.corner-ring {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 4px solid #ff9a1f;
+    position: absolute;
+    top: -14px;
+    right: 25px;
+    background: white;
+}
+
+/* Header Row (Icon + Title) */
+.header-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.header-row h2 {
+    margin-left: 12px;
+    font-size: 24px;
+    margin-bottom: 0;
+    font-weight: 700;
+    color: #222;
+}
+
+.icon {
+    font-size: 24px;
+    color: #f4b400;
+}
+
+/* University / Date / Location Row */
+.details {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.details i {
+    margin-right: 5px;
+    color: #666;
+}
+
+/* Description */
+.description {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.7;
+}
+
+#Edu{
+    display: flex;
+    margin-top: 50px;
+}
+#project{
+    display: flex;
+}
+
+.pro1:hover {
+
+   box-shadow: 5px 6px 8px;
+    color:rgb(22, 15, 203);
+}
+
+
+    .pro1{
+    background-color: white;
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    margin-left: 200px;
+    text-align: center;
+    margin-top: 30px;
+    
+}
+.pro2:hover {
+
+   box-shadow: 5px 6px 8px;
+    color:rgb(227, 28, 94);
+}
+
+
+    .pro2{
+    background-color: white;
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    margin-left: 200px;
+    text-align: center;
+    margin-top: 30px;
+    
+}
+
+#final{
+    background-color: rgb(70, 68, 68);
+    width: 100%;
+    height: 300px;
+    color: white;
+    display:flex;
+}
+ .pip{
+    margin-left: 20px;
+ }
+.quick{
+    margin-left:  50px;
+}

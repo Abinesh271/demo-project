@@ -1,0 +1,326 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+
+    .input{
+        /* background-color: yellow; */
+        /* padding: 20px 80px; */
+        width: 300px;
+        height: 60px;
+    }
+    .first {
+        background-image: linear-gradient(to top,white,blue);
+        height: 100vh;
+
+    }
+
+    h1 {
+        color: white;
+        font-size: xx-large;
+        margin-left: 50px;
+
+    }
+
+    .demo {
+        background-color: white;
+        width: 200px;
+        height: 200px;
+        border-radius: 20px;
+
+    }
+
+    .demo1 {
+        background-color: white;
+        width: 200px;
+        height: 200px;
+        border-radius: 20px;
+
+    }
+
+    .demo2 {
+        background-color: white;
+        width: 200px;
+        height: 200px;
+        border-radius: 20px;
+
+    }
+
+    .demo3 {
+        background-color: white;
+        width: 200px;
+        height: 200px;
+        border-radius: 20px;
+    }
+
+    .second {
+        display: flex;
+        gap: 20px;
+    }
+
+    .third {
+        margin-top: 50px;
+        margin-left: 20px;
+        display: flex;
+        
+    }
+    .virtual{
+        width: 100%;
+        height: 300px;
+        background-color: aliceblue;
+    }
+     .yamaha-footer {
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+ 
+.footer-bg {
+  background: linear-gradient(135deg, #1b2a98 50%, #000 50%);
+  padding: 60px 80px;
+}
+
+ 
+.footer-content {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+  gap: 40px;
+  z-index: 2;
+  position: relative;
+}
+
+ 
+.footer-column a {
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.footer-column ul li {
+  color: #d3d3d3;
+  font-size: 14px;
+  margin-bottom: 6px;
+  transition: color 0.3s;
+}
+
+.footer-column ul li:hover {
+  color: #fff;
+}
+
+
+.company-info p {
+  color: #b8b8b8;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+.contact p {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.contact strong {
+  color: #fff;
+}
+
+.social a {
+  display: inline-block;
+  color: #fff;
+  margin-right: 10px;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.social a:hover {
+  color: #007bff;
+}
+
+
+@media (max-width: 1024px) {
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+  .footer-bg {
+    padding: 40px 30px;
+  }
+}
+</style>
+
+<body>
+    <div class="first">
+        <h1>Yamaha Near You</h1>
+        <h3>Locate your nearest Yamaha dealer for a convenient biking experience.</h3>
+        <div class="second" style="display: flex;align-items: center;justify-content: center;">
+
+            <div class="demo">
+                <img src="c:\Users\Abinesh\OneDrive\Pictures\Screenshots\Screenshot 2025-10-21 145212.png" width="200px"
+                    style="border-radius: 20px;">
+            </div>
+            <div class="demo1">
+                <img src="c:\Users\Abinesh\OneDrive\Pictures\Screenshots\Screenshot 2025-10-21 145212.png" width="200px"
+                    style="border-radius: 20px;">
+            </div>
+            <div class="demo2">
+                <img src="c:\Users\Abinesh\OneDrive\Pictures\Screenshots\Screenshot 2025-10-21 145941.png" width="200px"
+                    style="border-radius: 20px;">
+            </div>
+            <div class="demo3">
+                <img src="c:\Users\Abinesh\OneDrive\Pictures\Screenshots\Screenshot 2025-10-21 150025.png" width="200px"
+                    style="border-radius: 20px;">
+
+            </div>
+
+
+
+
+        </div>
+        <!-- blue -->
+         <h1 style="display: flex;align-items: center;justify-content: center;">Select the service you wish to explore</h1>
+        <div class="third" style="display: flex;align-items: center;justify-content: center;">
+            <div class="demo4" style="margin-right: 10px;">
+
+                <form action="">
+                    
+                    <input class="input" type="text" list="list" placeholder="Blue Square" style="padding: 10px;">
+                    <datalist name="" id="list">
+                        <option value="blue square">blue square</option>
+                        <option value="sales" selected>sales</option>
+                        <option value="service center">service center</option>
+                        <option value="spare parts">spare parts</option>
+
+                    </datalist>
+                </form>
+            </div>
+            <div class="demo5" style="margin-right: 10px;">
+                <form>
+                    <input class="input" type="text" id="state" list="stateList" placeholder="--State--" style="padding: 10px;">
+                    <datalist id="stateList">
+                        <option value="Tamil Nadu">
+                        <option value="Maharashtra">
+                        <option value="Kerala">
+                        <option value="Delhi">
+                        <option value="Assam">
+                    </datalist>
+                </form>
+            </div>
+            <div class="demo6">
+                <div class="form-box">
+                <form>
+                    <input class="input" type="text" id="city" list="cityList" placeholder="Select or type a city" style="padding: 10px;">
+                    <datalist id="cityList">
+                    <option value="Chennai">
+                    <option value="Coimbatore">
+                    <option value="Mumbai">
+                    <option value="Kolkata">
+                    <option value="Trichy">
+                    <option value="Bengaluru">
+                    <option value="Hyderabad">
+                    <option value="Pune">
+                    <option value="Madurai">
+                    <option value="Thiruvannamalai">
+                    </datalist>
+                </form>
+             </div>
+        </div>
+    </div>
+    <div class="virtual">
+        <h1 style="color: blue; text-align: center; padding: 20px;">VIRTUAL STORE</h1>
+        <h3 style=" text-align: center; padding: 20px;">Experience Yamaha Products At The Virtual Store</h3>
+        <p  style=" text-align: center; padding: 20px;">Explore the newest Yamaha models and discover genuine accessories from the comfort of your own home. Dive into the online showroom experience and find your perfect ride.</p>
+
+    </div>
+    <footer class="yamaha-footer">
+  <div class="footer-bg">
+    <div class="footer-content">
+
+      <div class="footer-column company-info">
+        <p>
+          Yamaha Motor made its initial foray into India in 1985 as a joint-venture. 
+          In August 2001, it became a 100% subsidiary of Yamaha Motor Co., Ltd, Japan (YMC). 
+          In 2008, Mitsui & Co. Ltd. entered into an agreement with YMC to become a joint-investor 
+          in India Yamaha Motor Private Limited (IYM).
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <a href="yamahapro.html">Motorcycles</a>
+        <ul>
+          <a href="yamahapro.html">R3</a><br>
+          <a href="yamahapro.html">RayZR Street Rally 125 Fi</a><br>
+          <a href="yamahapro.html">R15V4</a><br>
+          <a href="yamahapro.html">R15S</a><br>
+          <a href="yamahapro.html">MT-15 Ver 2.0</a><br>
+          <a href="yamahapro.html">MT-03</a>
+          
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <a href="dealer.html">Dealer Networks</a>
+        <ul>
+          <a href="service.html">Dealer Locator</a><br>
+          <a href="dealer.html">Blue Square</a><br>
+          <a href="dealer.html">Virtual Store</a>
+        </ul>
+
+        <a href="Byer.html">Buyer's Guide</a>
+        <ul>
+          <a href="Byer.html">Model Comparison</a>
+          
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <a href="service.html">Services</a>
+        <ul>
+          <a href="service.html">SERVICE LOCATOR</a><br>
+          <a href="service.html">Skill Development</a><br>
+          <a href="service.html">Value Added Services</a>
+        </ul>
+
+        <a href="part.html">Parts</a>
+        <ul>
+          <a href="part.html">yamaha genuine parts</a>
+          <a href="part.html">Yamalube</a>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h3>Contact Us</h3>
+        <p>Toll Free<br><strong>1800 420 1600</strong></p>
+        <p>Email<br><strong>yes@yamaha-motor-india.com</strong></p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+        
+
+</body>
+
+</html>

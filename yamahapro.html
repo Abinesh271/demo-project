@@ -1,0 +1,402 @@
+<!-- <html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div>
+        <h1 style="text-align: center; color: blue;">YAMAHA</h1>
+        <nav>
+
+
+            <span style="justify-content: space-between;"><i class="fa-brands fa-searchengin"></span></i>
+        </nav>
+        <div style="display:;">
+            <img src="r3.jpg" alt="">
+            <div style="background-color: blue; width: 200px;height: 50px;"><span><i
+                        class="fa-slab-press fa-regular fa-cart-shopping"></i></span></div>
+            <img src="scooty.jpg" alt="">
+            <div style="background-color: blue; width: 200px;height: 50px;"><span><i
+                        class="fa-slab-press fa-regular fa-cart-shopping"></i></span></div>
+            <img src="R15S.jpg" alt="">
+            <div style="background-color: blue; width: 200px;height: 50px;"><span><i
+                        class="fa-slab-press fa-regular fa-cart-shopping"></i></span></div>
+        </div>
+
+
+    </div>
+
+
+</body>
+
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yamaha Products</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .bike {
+            width: 100%;
+            height: 150px;
+            background-color: blue;
+
+        }
+
+        .main {
+            background-color: white;
+        }
+
+        .container {
+            display: flex;
+        }
+
+        h1 {
+            text-align: center;
+
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+
+        }
+
+        .product {
+            text-align: center;
+
+        }
+
+        .product img {
+            width: 300px;
+            height: auto;
+
+        }
+
+        .icon {
+            background-color: blue;
+            color: white;
+            width: 300px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 20px;
+
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+            vertical-align: bottom;
+        }
+
+        #container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 40px 20px;
+        }
+
+        #container img {
+            width: 45%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+         .yamaha-footer {
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+ 
+.footer-bg {
+  background: linear-gradient(135deg, #1b2a98 50%, #000 50%);
+  padding: 60px 80px;
+}
+
+ 
+.footer-content {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+  gap: 40px;
+  z-index: 2;
+  position: relative;
+}
+
+ 
+.footer-column a {
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.footer-column ul li {
+  color: #d3d3d3;
+  font-size: 14px;
+  margin-bottom: 6px;
+  transition: color 0.3s;
+}
+
+.footer-column ul li:hover {
+  color: #fff;
+}
+
+
+.company-info p {
+  color: #b8b8b8;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+.contact p {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.contact strong {
+  color: #fff;
+}
+
+.social a {
+  display: inline-block;
+  color: #fff;
+  margin-right: 10px;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.social a:hover {
+  color: #007bff;
+}
+
+
+@media (max-width: 1024px) {
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+  .footer-bg {
+    padding: 40px 30px;
+  }
+}
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="bike">
+
+            <h1 style="color: white;">PRODUCTS</h1>
+
+            <nav>
+                <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </nav>
+        </div>
+        <h1 style="color: blue;">MOTORCYCLES</h1>
+
+        <div class="products">
+
+            <div class="product">
+                <img src="r3.jpg" width="200px">
+                <h3>R3</h3>
+
+                <h5 style="font-size: xx-small;"> R/WORLD IS CALLING</h5>
+                <div class="icon">
+
+                    <a href="#R3"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="scooty.jpg" alt="Yamaha Scooty">
+                <h3>RayZR Street Rally 125 Fi</h3>
+                <h5>Keep Rayzing</h5>
+                <div class="icon">
+                    <a href="#scooty"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                </div>
+            </div>
+
+            
+            <div class="product">
+                <img src="https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/color/racing-blue.webp" alt="Yamaha R15S">
+                <h3>R15V4</h3>
+                <h5>We R Racing Perfection</h5>
+                <div class="icon">
+                    <a href="#R15V4"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="R15S.jpg" alt="Yamaha R15S">
+                <h3>R15S</h3>
+                <h5>We R Racing Perfection</h5>
+                <div class="icon">
+                    <a href="#R15S"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/icestorm.webp"
+                    alt="">
+                <h3>MT-15 Ver 2.0</h3>
+                <h5>Tame the Darkness</h5>
+                <div class="icon">
+                    <a href="#MT-2.0"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                </div>
+            </div>
+            <div class="product">
+
+                <img src="download.jpg" alt="">
+                <h3> MT-03</h3>
+                <h5>Unleash Your Dark
+                </h5>
+
+                <div class="icon">
+                    <a href="#MT-03"><i class="fa-solid fa-cart-shopping" style="color: white;"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="container">
+        <img id="R3" src="R3-benefits-pc.webp" width="">
+        <img id="scooty"
+            src="https://www.yamaha-motor-india.com/theme/v4/images/webp_images/rayzr_all/ray-zr-streetrally125fihybrid/rayZR_sr-pc-benefits.webp?v=55"
+            width="100%">
+            <img id="R15V4" src="https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/r15v4-pc-benefits.webp?v=45" width="">
+        <img id="R15S"
+            src="https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15s/r15s-pc-benefits.webp?v=35"
+            width="">
+        <img id="MT-2.0"
+            src="https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/mt15v2-pc-benefits.webp?v=50"
+            alt="">
+        <img id="MT-03"
+            src="https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt03/mt03-pc-benefits.webp?v=15"
+            alt="">
+
+    </div>
+    <footer class="yamaha-footer">
+  <div class="footer-bg">
+    <div class="footer-content">
+
+      <div class="footer-column company-info">
+        <p>
+          Yamaha Motor made its initial foray into India in 1985 as a joint-venture. 
+          In August 2001, it became a 100% subsidiary of Yamaha Motor Co., Ltd, Japan (YMC). 
+          In 2008, Mitsui & Co. Ltd. entered into an agreement with YMC to become a joint-investor 
+          in India Yamaha Motor Private Limited (IYM).
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <a href="yamahapro.html">Motorcycles</a>
+        <ul>
+          <a href="yamahapro.html">R3</a><br>
+          <a href="yamahapro.html">RayZR Street Rally 125 Fi</a><br>
+          <a href="yamahapro.html">R15V4</a><br>
+          <a href="yamahapro.html">R15S</a><br>
+          <a href="yamahapro.html">MT-15 Ver 2.0</a><br>
+          <a href="yamahapro.html">MT-03</a>
+          
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <a href="dealer.html">Dealer Networks</a>
+        <ul>
+          <a href="service.html">Dealer Locator</a><br>
+          <a href="dealer.html">Blue Square</a><br>
+          <a href="dealer.html">Virtual Store</a>
+        </ul>
+
+        <a href="Byer.html">Buyer's Guide</a>
+        <ul>
+          <a href="Byer.html">Model Comparison</a>
+          
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <a href="service.html">Services</a>
+        <ul>
+          <a href="service.html">SERVICE LOCATOR</a><br>
+          <a href="service.html">Skill Development</a><br>
+          <a href="service.html">Value Added Services</a>
+        </ul>
+
+        <a href="part.html">Parts</a>
+        <ul>
+          <a href="part.html">yamaha genuine parts</a>
+          <a href="part.html">Yamalube</a>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h3>Contact Us</h3>
+        <p>Toll Free<br><strong>1800 420 1600</strong></p>
+        <p>Email<br><strong>yes@yamaha-motor-india.com</strong></p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+
+</body>
+
+</html>
